@@ -101,7 +101,10 @@ A full round-trip was verified in this workspace:
 - Verify summary: `1437/1437 OK, 0 missing, 0 mismatched, 0 extra`
 - Result: **100% binary match confirmed**
 
-## Depacking logs : 
+## Depacking logs:
+<details>
+<summary>Click to expand depacking logs</summary>
+
 ```
 [DEPACK] Mss32.dll -> raw copy
 [DEPACK] compress_assets.py -> raw copy
@@ -1534,11 +1537,14 @@ A full round-trip was verified in this workspace:
 
 [DEPACK] Complete. Manifest: /home/hp/vicecity/gta-vice-city_202110/iso/ext/manifest.json
 [DEPACK] Items: 1425, Errors: 0
-
-
 ```
 
+</details>
+
 ## Repacking logs : 
+<details>
+<summary>Click to expand repack logs:</summary>
+
 ```
 [REPACK] Mss32.dll -> raw copy
 [REPACK] compress_assets.py -> raw copy
@@ -2968,11 +2974,14 @@ A full round-trip was verified in this workspace:
 
 [REPACK] Complete. Output: /home/hp/vicecity/gta-vice-city_202110/iso/repacked_v2
 [REPACK] Items: 1425, Errors: 0
-
-
 ```
 
+</details>
+
 ## Binary matching logs : 
+<details>
+<summary>Click to expand binary matching logs:</summary>
+
 ```
 
 [OK] Mss32.dll
@@ -4411,6 +4420,6 @@ A full round-trip was verified in this workspace:
   Mismatched: 0
   Extra: 0
 [VERIFY] 100% binary match confirmed.
-
-
 ```
+
+</details>
