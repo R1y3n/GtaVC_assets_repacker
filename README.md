@@ -1543,7 +1543,7 @@ A full round-trip was verified in this workspace:
 
 ## Repacking logs : 
 <details>
-<summary>Click to expand repack logs:</summary>
+<summary>Click to expand repacking logs:</summary>
 
 ```
 [REPACK] Mss32.dll -> raw copy
